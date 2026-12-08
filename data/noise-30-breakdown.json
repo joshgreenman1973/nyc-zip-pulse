@@ -188,15 +188,15 @@
 ,{"zip":"11232","t":"Noise - Residential","n":"80"}
 ,{"zip":"11238","t":"Noise - Commercial","n":"80"}
 ,{"zip":"11103","t":"Noise - Residential","n":"80"}
-,{"zip":"10009","t":"Noise - Street/Sidewalk","n":"79"}
-,{"zip":"10451","t":"Noise - Street/Sidewalk","n":"79"}
 ,{"zip":"10471","t":"Noise - Residential","n":"79"}
 ,{"zip":"10310","t":"Noise - Residential","n":"79"}
-,{"zip":"10028","t":"Noise","n":"78"}
+,{"zip":"10451","t":"Noise - Street/Sidewalk","n":"79"}
+,{"zip":"10009","t":"Noise - Street/Sidewalk","n":"79"}
+,{"zip":"11427","t":"Noise - Residential","n":"78"}
+,{"zip":"10029","t":"Noise - Commercial","n":"78"}
 ,{"zip":"10463","t":"Noise - Street/Sidewalk","n":"78"}
 ,{"zip":"11211","t":"Noise","n":"78"}
-,{"zip":"10029","t":"Noise - Commercial","n":"78"}
-,{"zip":"11427","t":"Noise - Residential","n":"78"}
+,{"zip":"10028","t":"Noise","n":"78"}
 ,{"zip":"10034","t":"Noise - Vehicle","n":"77"}
 ,{"zip":"11433","t":"Noise - Residential","n":"77"}
 ,{"zip":"11355","t":"Noise - Street/Sidewalk","n":"75"}
@@ -256,50 +256,50 @@
 ,{"zip":"10014","t":"Noise","n":"56"}
 ,{"zip":"10033","t":"Noise - Vehicle","n":"55"}
 ,{"zip":"11412","t":"Noise - Residential","n":"55"}
-,{"zip":"11366","t":"Noise","n":"55"}
 ,{"zip":"11385","t":"Noise","n":"55"}
+,{"zip":"11366","t":"Noise","n":"55"}
 ,{"zip":"11231","t":"Noise","n":"55"}
-,{"zip":"11692","t":"Noise - Residential","n":"54"}
 ,{"zip":"11373","t":"Noise - Street/Sidewalk","n":"54"}
+,{"zip":"10026","t":"Noise","n":"54"}
 ,{"zip":"11238","t":"Noise - Helicopter","n":"54"}
 ,{"zip":"11233","t":"Noise","n":"54"}
 ,{"zip":"10027","t":"Noise","n":"54"}
 ,{"zip":"11426","t":"Noise - Residential","n":"54"}
-,{"zip":"10026","t":"Noise","n":"54"}
+,{"zip":"11692","t":"Noise - Residential","n":"54"}
 ,{"zip":"11212","t":"Noise","n":"54"}
+,{"zip":"10004","t":"Noise - Residential","n":"53"}
 ,{"zip":"11218","t":"Noise - Street/Sidewalk","n":"53"}
 ,{"zip":"10011","t":"Noise - Commercial","n":"53"}
 ,{"zip":"10463","t":"Noise","n":"53"}
-,{"zip":"10004","t":"Noise - Residential","n":"53"}
 ,{"zip":"11354","t":"Noise - Street/Sidewalk","n":"53"}
 ,{"zip":"10302","t":"Noise - Residential","n":"53"}
 ,{"zip":"11106","t":"Noise - Street/Sidewalk","n":"52"}
+,{"zip":"11221","t":"Noise","n":"52"}
+,{"zip":"10031","t":"Noise","n":"52"}
+,{"zip":"10040","t":"Noise","n":"52"}
 ,{"zip":"10459","t":"Noise - Street/Sidewalk","n":"52"}
 ,{"zip":"10454","t":"Noise - Street/Sidewalk","n":"52"}
-,{"zip":"11417","t":"Noise - Residential","n":"52"}
-,{"zip":"10040","t":"Noise","n":"52"}
-,{"zip":"10031","t":"Noise","n":"52"}
-,{"zip":"11221","t":"Noise","n":"52"}
 ,{"zip":"11429","t":"Noise - Residential","n":"52"}
+,{"zip":"11417","t":"Noise - Residential","n":"52"}
 ,{"zip":"11436","t":"Noise - Residential","n":"50"}
-,{"zip":"10036","t":"Noise - Street/Sidewalk","n":"49"}
 ,{"zip":"10301","t":"Noise - Street/Sidewalk","n":"49"}
 ,{"zip":"11416","t":"Noise - Residential","n":"49"}
+,{"zip":"10036","t":"Noise - Street/Sidewalk","n":"49"}
 ,{"zip":"10037","t":"Noise - Street/Sidewalk","n":"49"}
 ,{"zip":"10028","t":"Noise - Residential","n":"49"}
 ,{"zip":"10312","t":"Noise - Residential","n":"48"}
 ,{"zip":"11105","t":"Noise - Street/Sidewalk","n":"48"}
-,{"zip":"11249","t":"Noise","n":"47"}
 ,{"zip":"10021","t":"Noise - Residential","n":"47"}
-,{"zip":"10001","t":"Noise","n":"47"}
 ,{"zip":"10002","t":"Noise - Vehicle","n":"47"}
 ,{"zip":"11377","t":"Noise","n":"47"}
+,{"zip":"11249","t":"Noise","n":"47"}
 ,{"zip":"11373","t":"Noise - Commercial","n":"47"}
 ,{"zip":"10023","t":"Noise - Street/Sidewalk","n":"47"}
+,{"zip":"10001","t":"Noise","n":"47"}
+,{"zip":"11203","t":"Noise - Street/Sidewalk","n":"46"}
 ,{"zip":"11213","t":"Noise","n":"46"}
 ,{"zip":"11220","t":"Noise - Vehicle","n":"46"}
 ,{"zip":"11216","t":"Noise","n":"46"}
-,{"zip":"11203","t":"Noise - Street/Sidewalk","n":"46"}
 ,{"zip":"10030","t":"Noise - Street/Sidewalk","n":"45"}
 ,{"zip":"10128","t":"Noise - Street/Sidewalk","n":"44"}
 ,{"zip":"11218","t":"Noise","n":"44"}
